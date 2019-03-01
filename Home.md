@@ -1,1 +1,1 @@
-[cookies](https://github.com/TairinySimeonato/HTTP-Headers/wiki/Cookies)
+[* Cookies](https://github.com/TairinySimeonato/HTTP-Headers/wiki/Cookies)
