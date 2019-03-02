@@ -1,9 +1,9 @@
-<b> * What are cookies?</b>
+<b> What are cookies?</b>
 
-<b> * How are they generated?</b>
+<b> How are they generated?</b>
 
-* What are cookie flags?
+<b> What are cookie flags? </b>
 
-* Different types of cookies
+<b> Different types of cookies </b>
 
-* Vulnerabilities in cookies
+<b> Cookie Security </b>
