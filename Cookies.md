@@ -10,3 +10,4 @@
 
 <b> Sources </b>
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
+* https://en.wikipedia.org/wiki/HTTP_cookie
