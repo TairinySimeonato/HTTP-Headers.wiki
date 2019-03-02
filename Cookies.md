@@ -1,4 +1,4 @@
-# * What are cookies?
+<b> * What are cookies?
 
 * How are they generated?
 
