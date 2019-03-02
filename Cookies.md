@@ -1,6 +1,6 @@
-<b> * What are cookies?
+<b> * What are cookies?</b>
 
-* How are they generated?
+<b> * How are they generated?</b>
 
 * What are cookie flags?
 
