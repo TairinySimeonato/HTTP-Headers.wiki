@@ -7,3 +7,6 @@
 <b> Different types of cookies </b>
 
 <b> Cookie Security </b>
+
+<b> Sources </b>
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
