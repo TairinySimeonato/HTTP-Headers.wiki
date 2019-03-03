@@ -36,10 +36,13 @@ hyjack session or play beef (research more beef)
 * Use the right atributes;
 
 Example of a secure cookie:
-'''
+
+```
 Set-Cookie: __Host-SessionID=3h93…;
 Path=/;Secure;HttpOnly;SameSite=Strict 
-'''
+```
+
+<b> 7. Cookie Atributes </b>
 
 
 <b> 8.  Sources </b>
