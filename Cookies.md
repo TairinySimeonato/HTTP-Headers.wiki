@@ -25,9 +25,22 @@ Default path=/
 Set-Cookie: __Host-SessionID=3h93…;
 Path=/;Secure;HttpOnly;SameSite=Strict 
 
-<b> Sources </b>
+<b> 6. The problems with cookies </b>
+
+* Cookies can contain sensitive data in plain text;
+* HTTP does not encrypt its headers. Cookies may be vulnerable to sniffing;
+* An attacker can perform a MITM or Replay attack by sniffing a victim Session ID.
+
+<b> 7. </b>
+
+what an attacker can do with document.cookie?
+
+
+<b> 8.  Sources </b>
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
 * https://en.wikipedia.org/wiki/HTTP_cookie
 * https://www.beyondsecurity.com/scan_pentest_network_vulnerabilities_web_application_cookies_lack_secure_flag
 * https://www.owasp.org/images/a/a0/OWASPLondon20171130_Cookie_Security_Myths_Misconceptions_David_Johansson.pdf
 * https://flaviocopes.com/cookies/
+* https://community.akamai.com/customers/s/article/Security-in-Cookies?language=en_US
+* https://blog.webf.zone/ultimate-guide-to-http-cookies-2aa3e083dbae
