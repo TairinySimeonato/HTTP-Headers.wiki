@@ -44,6 +44,11 @@ Path=/;Secure;HttpOnly;SameSite=Strict
 
 <b> 7. Cookie Atributes </b>
 
+* HTTPOnly - browser does not allow Javascript to access cookies. This prevents against XSS, since document.cookie is blocked.  
+* Secure - browser only sends cookies over HTTPS or TLS (secure connections)
+* Path - specifies the location or path the cookie is valid for. Value usually is "/", which means every request will get the cookie.
+* Domain - specifies whether or not to send the cookie to sub-domains. 
+* SameSite - This attribute offers a defense against CSRF attacks when the value is set to "Strict". It basically requests the browser to only send the cookie when you are using the web application directly. When another site tries to request something from the web application, the cookie is not sent. This effectively makes CSRF impossible, because an attacker can not use a user’s session from his site anymore. 
 
 <b> 8.  Sources </b>
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
